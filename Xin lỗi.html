@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lời Xin Lỗi Chân Thành</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f8f0f4 0%, #e3f2fd 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            padding: 40px;
+            width: 90%;
+            max-width: 800px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .container:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #e74c3c, #f39c12, #e74c3c);
+        }
+        h1 {
+            color: #e74c3c;
+            margin: 20px 0 30px;
+            font-size: 2.5rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+        .message-container {
+            max-height: 300px;
+            overflow-y: auto;
+            padding: 15px;
+            margin: 0 0 30px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            background: #fafafa;
+            text-align: left;
+        }
+        .message {
+            font-size: 18px;
+            line-height: 1.8;
+            white-space: pre-line;
+        }
+        .image-container {
+            margin: 30px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border: 5px solid #fff;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        img:hover {
+            transform: scale(1.03);
+        }
+        .signature {
+            font-style: italic;
+            margin-top: 25px;
+            text-align: right;
+            color: #777;
+            font-size: 1.2rem;
+            padding-right: 10px;
+        }
+        .heart {
+            color: #e74c3c;
+            font-size: 2rem;
+            margin: 20px 0;
+            animation: pulse 1.5s infinite;
+            text-shadow: 0 0 10px rgba(231, 76, 60, 0.5);
+        }
+        .flowers {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.2;
+            z-index: 0;
+        }
+        .flower1 {
+            top: 40px;
+            left: 30px;
+            transform: rotate(-30deg);
+        }
+        .flower2 {
+            bottom: 40px;
+            right: 30px;
+            transform: rotate(20deg);
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+                width: 95%;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .message {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="flowers flower1">🌸</div>
+        <div class="flowers flower2">💐</div>
+        
+        <h1>Gửi Kim Chi :333</h1>
+        
+        <div class="message-container">
+            <div class="message" id="customMessage">
+Xin lỗi Kim Chi nhiều lắm, t không biết phải làm gì nữa, t không chịu được, không muốn chia tay một chút nào cả, t không biết làm gì để tiếp nữa, xin lỗi m nhiều lắm, t không muốn cố nữa, dính đến t chắc m mệt lắm rồi, m chịu khổ nhiều rồi, xin lỗi nhiều lắm, t yêu m nhiều lắm, yêu nhiều lắm, m bảo t không có m t vẫn bình thường thôi, nhưng mà, không đâu m ơi, t sợ lắm, t muốn chết lắm, t đau lắm m ơi, chân tay t đau quá, t không muốn cố sống nữa, t muốn làm nhiều thứ lắm, muốn được làm nhiều thứ với m lắm, cuộc sống t cũng muốn được làm nhiều thứ lắm nhưng mà hết rồi, làm cũng không có ý nghĩa gì nữa, t xin lỗi m nhiều lắm, thật sự xin lỗi m nhiều lắm, có ra sao thì t vẫn yêu m nhiều lắm, yêu m rất rất nhiều, t sợ m bỏ t lắm, t sợ lắm, t xin lỗi nhiều, xin lỗi m nhiều lắm.... t yêu m nhiều lắm, yêu m rất rất nhiều... Yêu Kim Chi nhiều lắm... Cảm ơn nhiều... Xin lỗi nhiều...
+            </div>
+        </div>
+        
+        <div class="heart">❤️</div>
+        
+        <div class="image-container">
+            <img id="apologyImage" src="https://i.ibb.co/HvgGZQr/2536e0d4-0bbc-4f2b-b5cb-d00207cab9ad.jpg" alt="Hình ảnh xin lỗi chân thành">
+        </div>
+        
+        <p class="signature">- K.Vinh -</p>
+    </div>
+
+    <script>
+        // Hàm để lấy tham số từ URL
+        function getQueryParam(param) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(param);
+        }
+
+        // Kiểm tra xem có thông điệp tùy chỉnh trong URL không
+        window.onload = function() {
+            const message = getQueryParam('message');
+            const imageUrl = getQueryParam('image');
+            
+            if (message) {
+                document.getElementById('customMessage').textContent = decodeURIComponent(message);
+            }
+            
+            if (imageUrl) {
+                document.getElementById('apologyImage').src = decodeURIComponent(imageUrl);
+            }
+        }
+    </script>
+</body>
+</html>
